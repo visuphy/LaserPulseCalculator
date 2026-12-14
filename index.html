@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laser Pulse Calculator</title>
     <link rel="icon" type="image/png" href="/favicon.png">
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="/assets/fontawesome-6.1.1/css/all.min.css" />
+    <script src="vendor/tailwindcss-3.4.17/tailwindcss.js"></script>
+    <script src="vendor/lucide-0.577.0/lucide.min.js"></script>
     <style>
         /* Custom scrollbar - Light Theme */
         ::-webkit-scrollbar {
@@ -452,6 +452,8 @@
 
             <!-- Comments Section (Hidden by default) -->
             <div id="comments-panel" class="hidden mt-8 pt-8 border-t border-slate-200">
+                <!-- Inactive until the visitor clicks "Show comments" (see /layout.js). -->
+                <template class="comments-embed">
                 <script src="https://giscus.app/client.js"
                         data-repo="visuphy/LaserPulseCalculator"
                         data-repo-id="R_kgDOQdEEzA"
@@ -468,6 +470,7 @@
                         crossorigin="anonymous"
                         async>
                 </script>
+                </template>
             </div>
         </div>
     </section>
